@@ -9,3 +9,5 @@ _posts/common-problem/
 /.idea/vcs.xml
 /.idea/zlmlzz.github.io.iml
 /sync-from-zlmlzz.sh
+AGENTS.md
+.jekyll-metadata
