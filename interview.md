@@ -4,28 +4,34 @@ layout: post
 ---   
 
 ## 李壮壮:后端
-* 手机:15301921737
-* Email:lizhuangzhuang@fancyei.com
-* 教育背景:2014-2018,徐州医科大学物联网工程
-* [博客](https://www.fancyei.com):https://www.fancyei.com
-* [简历下载](https://www.fancyei.com/李壮壮-简历.pdf)
+<ul>
+  <li>手机:15301921737</li>
+  <li>Email:lizhuangzhuang@fancyei.com</li>
+  <li>教育背景:2014-2018,徐州医科大学物联网工程</li>
+  <li><a href="https://www.fancyei.com">博客</a>:https://www.fancyei.com</li>
+  <li class="resume-print-item"><a class="resume-print-link" href="#" onclick="window.print();return false;">简历下载</a></li>
+</ul>
 
 ## 专业技能
-* 基础:熟悉Java,JVM,并发和集合等,无障碍阅读英文技术文档
-* 框架及组件:熟悉后端框架Spring,Spring MVC,Mybatis,Spring Boot,Spring Cloud
-* 熟悉后端中间件和工具Tomcat,nginx,ELK,rabbitMQ,fastdfs等
-* 熟悉数据库MySQL,redis等
-* 容器:docker,cloud foundry,k8s等
-* 监控:zabbix,skywalking
-* 工具:git,maven,Jenkins
+* 基础:熟悉Java,JVM,并发,集合,常用数据结构与算法,无障碍阅读英文技术文档
+* 框架及组件:熟悉Spring,Spring MVC,MyBatis,Spring Boot,Spring Cloud等后端框架与微服务组件
+* 中间件:熟悉Tomcat,Nginx,ELK,Elasticsearch,RabbitMQ,RocketMQ,Kafka,Zookeeper,FastDFS等
+* 数据库与缓存:熟悉MySQL,Redis,索引优化,锁机制,读写分离和分库分表等
+* 分布式与容器:熟悉Dubbo,Eureka,Feign,Sentinel,Docker,Cloud Foundry,K8S等
+* 监控与运维:熟悉Zabbix,SkyWalking,Linux,Shell,负载均衡和常见部署排障流程
+* 工具链:熟悉Git,Maven,Jenkins,Jekyll,Liquid,Sass,Markdown等工程与内容构建工具
 * 公共服务:支付宝对接,OSS,号码隐私AXN
-* 前端开发:Jquery
+* 前端开发:熟悉jQuery,PJAX,静态站点交互和基础页面样式调整
 
 ## 项目经历
 ### 网站负责人 | fancy诶 | 2022/03-至今
-* 项目介绍:fancy诶网站是我自行搭建的网站,目前有登录和评论两个功能,网站主要用于学习记录和技术分享交流
-* 工作内容:整个网站的设计开发和维护
-* 技术点:Spring Boot,Freemarker,Thymeleaf
+* 项目介绍:fancy诶是我自行维护的个人技术博客与知识库,用于沉淀Java后端,数据库,分布式与微服务,中间件,算法,运维工具和生活复盘等内容
+* 工作内容:负责站点的内容结构设计,页面模板维护,样式与交互优化,文章分类治理,专题路线整理和日常发布维护
+* 基于Jekyll内容结构维护_posts,独立页面,布局模板,include,Sass和静态资源,通过Markdown front matter保持文章分类,标签,描述和关键词一致
+* 整理专题总览,算法路线图和短文章索引,将分散文章按Java核心,数据库,微服务,中间件,云原生与可观测性等路径重组,提升长期查阅效率
+* 优化浏览体验,维护侧边栏分类,文章目录,前端搜索,分享链接复制,PJAX局部刷新,NProgress加载反馈等纯前端交互
+* 维护SEO,RSS,站点地图,代码高亮,静态构建和本地预览流程,并持续清理构建警告和公开内容边界
+* 技术点:Jekyll,Liquid,Kramdown,Rouge,Sass,jQuery,PJAX,NProgress,GitHub Pages/静态托管
 * [项目地址](https://www.fancyei.com):https://www.fancyei.com
 
 ### 研发负责人 | HHRC | 2021/04-2021/10
@@ -39,7 +45,7 @@ layout: post
 * 技术点:Spring Cloud,docker,Elasticsearch,Logstash,redis,nginx,MySQL等
 
 ### 后端研发 | 国泰君安门户 | 2020/07-2020/09
-* 工作内容:负责Elasticsearch搜索模块的开发与后期维护,优化,解决Elsaticsearch复杂的搜索场景问题对接外部接口
+* 工作内容:负责Elasticsearch搜索模块的开发与后期维护,优化,解决Elasticsearch复杂搜索场景问题并对接外部接口
 * 技术点:Java后端,Spring Cloud,Elasticsearch,MySQL,Redis等
 
 ### 后端研发 | 安联锐视SRM | 2020/05-2020/07
@@ -52,14 +58,14 @@ layout: post
 * 工作内容:负责项目整体后端设计与开发,以及后期的日常运营维护,故障处理等
 * 负责模块的整体设计,从0到1的搭建,部署,发布,测试
 * 模块主要包括:价格模块,工作流模块,待办任务模块,基础数据模块,定时任务调度模块等
-* 负责模块性能的调整优化,通过火焰图分析找到待办任务模块的瓶颈闭关进行性能调优,降低平响,价格模块和价格阶梯在产品层面进行竞品调研和上线优化实验
+* 负责模块性能的调整优化,通过火焰图分析找到待办任务模块的瓶颈并进行性能调优,降低平均响应耗时,价格模块和价格阶梯在产品层面进行竞品调研和上线优化实验
 * 技术点:Java后端,Json,Spring Boot,MySQL,Redis,nginx,shell等
 
 ### 电商项目 | 空闲时间
 * 制作,独立部署k8s服务,以熟悉整体架构
 * 主要设计模块包括:个人中心,商品模块,订单模块,支付模块等
-* 系统架构:前端使用开源的Vue框架,Spring Boot作为后端业务逻辑方案,数据库MySQL,缓存redis,k8s后端集群,HA负载均衡,Elasticsearch做为商品查找,日志检索服务模块
-* 压力测试:shell编写模拟批量用户请求,http_load压力测试,24台4c4g虚拟机情况下,QPS大约1k左右平响30ms
+* 系统架构:前端使用开源的Vue框架,Spring Boot作为后端业务逻辑方案,数据库MySQL,缓存Redis,K8S后端集群,HA负载均衡,Elasticsearch作为商品查找和日志检索服务模块
+* 压力测试:Shell编写模拟批量用户请求,http_load压力测试,24台4c4g虚拟机情况下,QPS大约1k左右,平均响应30ms
 
 ## 工作经历
 ### 浙江网新恒天软件有限公司 | 2020/07-2021/10

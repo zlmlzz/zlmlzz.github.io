@@ -2,7 +2,7 @@
 layout: compress
 ---
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
   {% include head.html %}
   <body>
     {% include sidebar.html %}
@@ -12,6 +12,9 @@ layout: compress
       <nav class="top-nav">
         <div class="items">
           <div class="item">
+            <a class="top-nav-link" href="/topics.html">专题总览</a>
+          </div>
+          <div class="item">
             <a class="top-nav-link" href="/about-site.html">关于网站</a>
           </div>
           <div class="item">
@@ -20,33 +23,18 @@ layout: compress
           <div class="item">
             <a class="top-nav-link" href="/suggestions.html">网站建议</a>
           </div>
-          <div class="login-item">
-            <span class="login"/>
-            <ul class="head-dropdown">
-              <li>
-                <a class="do-login" id="login-btn" href="/login.html">登录</a>
-              </li>
-              <li>
-                <a class="exit" id="exit-btn">退出</a>
-              </li>
-              <li>
-                <a class="register" id="register-btn" href="/register.html">注册</a>
-              </li>
-            </ul>
-          </div>
         </div>
       </nav>
-      </div>
 
       {{ content }}
 
       <div class="footer">
         <div class="container">
           <p class="footer-entry">所有内容皆来自网络与自己整理,如有侵权请通过邮箱联系我删除</p>
-          备案号:<a class="footer-entry" style="text-decoration:none;color: #BCC1C4;" href="https://beian.miit.gov.cn/" target="_blank">浙ICP备2022006034号-1</a>
+          备案号:<a class="footer-entry" style="text-decoration:none;color: #BCC1C4;" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">浙ICP备2022006034号-1</a>
         </div>
         <div style="width:300px;margin:0 auto;">
-          <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=33010602012264" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;">
+          <a target="_blank" rel="noopener noreferrer" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=33010602012264" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;">
             <img src="/assets/img/beian.png" style="float:left;"/><p style="float:left;height:20px;line-height:20px;margin: 0px 0px 0px 5px; color:#BCC1C4;">浙公网安备 33010602012264号</p>
           </a>
         </div>

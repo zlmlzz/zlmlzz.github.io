@@ -1,15 +1,15 @@
-#gitee
-include: [_includes]
-include: [_layouts]
-include: [_sass]
 # Site settings
 title: Life of L
-email: lizhuangzhuang@fancy.com
+email: 2327567698@qq.com
 description: > # this means to ignore newlines until "baseurl:"
   李壮壮的博客
 baseurl: "" # the subpath of your site, e.g. /blog/
-rss_url: /pages/feed.xml
+url: "https://www.fancyei.com"
+rss_url: /feed.xml
 author: L
+
+include:
+  - _headers
 
 # Sidebar filter
 # Choose 'tag' or 'category' as filter in sidebar.
@@ -18,7 +18,6 @@ recent_num: 20
 
 # Social account
 github: zlmlzz
-gitee: zlmlzz
 
 # avatar and Favicon
 avatar: /assets/img/avatar.jpg
@@ -36,6 +35,14 @@ highlighter: rouge
 mathjax: disabled
 sass:
   style: compressed
+
+exclude:
+  - AGENTS.md
+  - README.md
+  - .DS_Store
+  - .idea/
+  - .jekyll-cache/
+  - .jekyll-metadata
 
 # Jekyll Plugin
 # https://help.github.com/articles/adding-jekyll-plugins-to-a-github-pages-site/

@@ -1,4 +1,8 @@
 
+@use 'sass:color'
+@use 'variables' as *
+@use '02-icon' as *
+
 #post-toc-menu
   display: block
   position: fixed
@@ -43,7 +47,7 @@
   bottom: 0
   right: -$post-toc-width
   z-index: 30
-  background: transparentize($post-toc-bg, 0.1)
+  background: color.adjust($post-toc-bg, $alpha: -0.1)
   border-top: 1px solid $post-toc-border-color
   border-left: 1px solid $post-toc-border-color
   border-radius: 10px 0 0 0

@@ -1,4 +1,8 @@
 
+@use 'sass:color'
+@use 'variables' as *
+@use '02-icon' as *
+
 #main
   float: right
   width: 100%
@@ -51,11 +55,6 @@ h1 + h2, h2 + h3, h3 + h4, h4 + h5, h5 + h6
         @extend %icon
         @extend %icon-price-tags
         margin-right: .2em
-      &.comment:before
-        @extend %icon
-        @extend %icon-bubble
-        margin-right: .2em
-
   a
     word-break: break-all
     text-decoration: none
@@ -93,6 +92,7 @@ h1 + h2, h2 + h3, h3 + h4, h4 + h5, h5 + h6
   img
     display: block
     max-width: 100%
+    height: auto
     border: $post-img-border-width solid $post-img-border-color
 
   code
@@ -117,7 +117,7 @@ h1 + h2, h2 + h3, h3 + h4, h4 + h5, h5 + h6
     &::-webkit-scrollbar-thumb
       background: $code-scrollbar-color
       &:hover
-        background: darken($code-scrollbar-color, 10%)
+        background: color.adjust($code-scrollbar-color, $lightness: -10%)
 
   hr
     height: 0
@@ -151,14 +151,6 @@ h1 + h2, h2 + h3, h3 + h4, h4 + h5, h5 + h6
     &.weibo:before
       @extend %icon-sina-weibo
 
-// commentModule
-#commentModule
-  max-width: $post-max-width
-  width: $post-width-at-3-columns
-  margin: auto
-  padding: 0 10px
-
-
 // footer
 .footer
   margin-top: 50px
@@ -170,7 +162,7 @@ h1 + h2, h2 + h3, h3 + h4, h4 + h5, h5 + h6
   &-entry
     margin: 0
     > a
-      color: darken($footer-color, 15%)
+      color: color.adjust($footer-color, $lightness: -15%)
       text-decoration: none
       transition: color .15s linear
       outline: none
